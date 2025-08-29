@@ -1,23 +1,37 @@
-import logo from './logo.svg';
-import './App.css';
+import Banner from "./componentes/Banner";
+
+import Menu from "./componentes/Menu";
+import Projetos from "./componentes/Projetos";
+import Habilidades from "./componentes/Habilidades";
+import SobreMim from "./componentes/SobreMim";
+import Contato from "./componentes/Contato";
+import Rodape from "./componentes/Rodape";
+import ScrollToTopButton from "./componentes/ScrollToTopButton";
+
 
 function App() {
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div>
+      <Menu/>
+      <Banner/>
+
+      <section id="sobremim">
+         <SobreMim/>
+      </section>
+      <section id="projetos">
+        <Projetos />
+      </section>
+      <section id ="habilidades">
+       <Habilidades/>
+      </section>
+      <section id="contato">
+        <Contato/>
+      </section>
+      <Rodape/>
+
+      <ScrollToTopButton/>
+
+      
     </div>
   );
 }

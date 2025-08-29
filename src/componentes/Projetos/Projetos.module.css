@@ -1,0 +1,22 @@
+.cards{
+    display: flex;
+    gap: 20px; /* Espaçamento entre os cards */
+    flex-wrap: wrap;
+    justify-content: center; /* Centraliza horizontalmente */
+    padding: 25px;
+}
+
+.corFundo{
+    background-color: var(--verde);
+    width: 100%;
+    padding: 20px;
+}
+
+.letra{
+    color: white;
+    text-align: center;
+    font-family: var(--fonte-secundaria);
+    font-size: 2rem;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+}
